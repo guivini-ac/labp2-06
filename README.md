@@ -1,3 +1,8 @@
+> **Disciplina:** Tópicos em Inteligência Artificial — 2026.1  
+> **Professor:** Prof. Dimmy Magalhães  
+> **Instituição:** iCEV - Instituto de Ensino Superior  
+> **Laboratório:** P2-06
+
 # Laboratório 6 - P2: Construindo um Tokenizador BPE e Explorando o WordPiece
 
 ## Descrição
